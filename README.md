@@ -17,6 +17,14 @@
 > **🇬🇧 100% Non-Commercial Fan Project — A Free Gift to All ZX Spectrum Lovers & ESP32 Enthusiasts!**  
 > Built purely out of passion for 8-bit history, DIY soldering, and retro-computing preservation — completely free and strictly non-commercial. Selling pre-flashed devices or using this project commercially is prohibited. All rights to the original game ***Saboteur!*** (1985), its artwork, room layouts, and characters belong to **Clive Townsend**. Please support the original creator by purchasing the official release on **[Steam](https://store.steampowered.com/app/945780/Saboteur/)** or modern consoles!
 
+### Live Hardware Demo (ESP32-S3 + 2.0" ST7789 IPS + GPIO14 Speaker + 5-Wire Pad)
+
+<p align="center">
+  <img src="assets/hardware-demo.gif" alt="Live ESP32-S3 Saboteur Hardware Demo" width="680">
+</p>
+
+![Real Hardware Build — ESP32-S3, ST7789 IPS & 5-Wire Keypad](assets/hardware-photo.jpg)
+
 ![Saboteur! ESP32-S3 Showcase](assets/showcase.png)
 
 ---
