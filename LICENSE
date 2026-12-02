@@ -1,0 +1,61 @@
+NON-COMMERCIAL FAN TRIBUTE & OPEN-SOURCE ENGINE NOTICE
+===============================================================================
+
+1. НЕКОММЕРЧЕСКИЙ СТАТУС ПРОЕКТА (RU)
+-------------------------------------------------------------------------------
+Данный проект является полностью НЕКОММЕРЧЕСКИМ любительским трибьютом и
+выложен бесплатно в подарок всем поклонникам ZX Spectrum и энтузиастам ESP32
+исключительно для личного, образовательного и радиолюбительского (DIY)
+использования.
+
+Любое коммерческое использование проекта (включая продажу прошитых плат,
+карманных консолей, наборов с предустановленной игрой или платное
+распространение) СТРОГО ЗАПРЕЩЕНО.
+
+Оригинальная игра «Saboteur!» (ZX Spectrum 48K, 1985) создана Клайвом
+Таунсендом (Clive Townsend) и первоначально издана Durell Software Ltd.
+Все права на название, оригинальную графику, архитектуру комнат и персонажей
+принадлежат их законным правообладателям. Пожалуйста, поддержите автора
+оригинала покупкой официальных изданий Saboteur! на современных платформах.
+
+
+2. NON-COMMERCIAL STATUS & ORIGINAL GAME ATTRIBUTION (EN)
+-------------------------------------------------------------------------------
+This project is a 100% NON-COMMERCIAL fan tribute released free of charge as a
+gift to all ZX Spectrum lovers and ESP32 hardware enthusiasts strictly for
+personal, educational, and DIY hobbyist use.
+
+Any commercial use of this repository (including selling pre-flashed boards,
+handheld consoles, commercial kits bundling the game data, or paid distribution)
+is STRICTLY PROHIBITED.
+
+"Saboteur!" (ZX Spectrum 48K, 1985) was created by Clive Townsend and originally
+published by Durell Software Ltd. All original room layouts, character graphics,
+title artwork, and game design concepts remain the intellectual property of
+their respective creator(s) and rights holders. Please support Clive Townsend's
+official releases of Saboteur! on Steam and modern consoles.
+
+Bonus route map (marshrut_k_vertoletu.png) is annotated over the community
+ZX Spectrum map by Pavero (2002), Mike Myers (2010), and Sdh (2023)
+(zx-spectrum.cz).
+
+
+3. MIT LICENSE (Original ESP32-S3 C++ Engine, ULA Renderer & Keypad Driver Only)
+-------------------------------------------------------------------------------
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the original ESP32-S3 engine, ST7789 renderer, and 5-wire keypad driver code
+(excluding third-party 1985 game data/artwork covered in Sections 1-2 above),
+to deal in that code without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, and distribute, subject to the
+following conditions:
+
+The above copyright and non-commercial attribution notices shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
